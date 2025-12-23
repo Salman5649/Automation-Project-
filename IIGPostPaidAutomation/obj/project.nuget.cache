@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ol67U93Wriw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\salman.rahman\\source\\repos\\IIGPostPaidAutomation\\IIGPostPaidAutomation\\IIGPostPaidAutomation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\salman.rahman\\.nuget\\packages\\dotnetseleniumextras.waithelpers\\3.11.0\\dotnetseleniumextras.waithelpers.3.11.0.nupkg.sha512",
+    "C:\\Users\\salman.rahman\\.nuget\\packages\\selenium.support\\4.35.0\\selenium.support.4.35.0.nupkg.sha512",
+    "C:\\Users\\salman.rahman\\.nuget\\packages\\selenium.webdriver\\4.35.0\\selenium.webdriver.4.35.0.nupkg.sha512"
+  ],
+  "logs": []
+}

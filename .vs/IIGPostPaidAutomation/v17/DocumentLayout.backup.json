@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\salman.rahman\\source\\repos\\IIGPostPaidAutomation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4571CA47-2D9A-474D-BDAA-0F4ED211D709}|IIGPostPaidAutomation\\IIGPostPaidAutomation.csproj|c:\\users\\salman.rahman\\source\\repos\\iigpostpaidautomation\\iigpostpaidautomation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4571CA47-2D9A-474D-BDAA-0F4ED211D709}|IIGPostPaidAutomation\\IIGPostPaidAutomation.csproj|solutionrelative:iigpostpaidautomation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\salman.rahman\\source\\repos\\IIGPostPaidAutomation\\IIGPostPaidAutomation\\Program.cs",
+              "RelativeDocumentMoniker": "IIGPostPaidAutomation\\Program.cs",
+              "ToolTip": "C:\\Users\\salman.rahman\\source\\repos\\IIGPostPaidAutomation\\IIGPostPaidAutomation\\Program.cs",
+              "RelativeToolTip": "IIGPostPaidAutomation\\Program.cs",
+              "ViewState": "AgIAAGMCAAAAAAAAAAAAwG4CAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:08:13.177Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
